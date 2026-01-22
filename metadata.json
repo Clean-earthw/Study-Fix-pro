@@ -1,0 +1,5 @@
+{
+  "name": "StudyFix: AI Infographic Study Tool",
+  "description": "Upload educational PDFs to instantly generate study guides and infographics. Uses Gemini 3 Flash for text analysis and Gemini 2.5 Flash Image for visual synthesis.",
+  "requestFramePermissions": []
+}
